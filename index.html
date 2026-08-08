@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;overflow-x:hidden;overflow-y:scroll !important;height:auto !important;min-height:100vh;}body{background-color:#fff8f6;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface": "#fff8f6",
+                "surface-tint": "#964261",
+                "primary-container": "#f48fb1",
+                "on-primary": "#ffffff",
+                "on-secondary-fixed": "#241a00",
+                "tertiary": "#615e5b",
+                "primary-fixed-dim": "#ffb0c9",
+                "surface-dim": "#fbd1c4",
+                "secondary-container": "#fed65b",
+                "secondary-fixed-dim": "#e9c349",
+                "on-surface": "#2c160e",
+                "inverse-primary": "#ffb0c9",
+                "on-tertiary-fixed": "#1d1b19",
+                "background": "#fff8f6",
+                "secondary-fixed": "#ffe088",
+                "on-error": "#ffffff",
+                "on-secondary": "#ffffff",
+                "surface-variant": "#ffdbd0",
+                "surface-container-high": "#ffe2da",
+                "surface-container-low": "#fff1ed",
+                "secondary": "#735c00",
+                "primary-fixed": "#ffd9e2",
+                "tertiary-fixed": "#e7e1de",
+                "error": "#ba1a1a",
+                "on-error-container": "#93000a",
+                "surface-bright": "#fff8f6",
+                "outline-variant": "#d8c1c6",
+                "inverse-on-surface": "#ffede8",
+                "outline": "#867277",
+                "tertiary-fixed-dim": "#cbc5c2",
+                "error-container": "#ffdad6",
+                "on-primary-container": "#722544",
+                "on-primary-fixed-variant": "#792b4a",
+                "inverse-surface": "#442a22",
+                "surface-container-lowest": "#ffffff",
+                "on-background": "#2c160e",
+                "on-tertiary-container": "#43413e",
+                "on-secondary-container": "#745c00",
+                "on-surface-variant": "#534247",
+                "primary": "#964261",
+                "on-tertiary-fixed-variant": "#494644",
+                "surface-container-highest": "#ffdbd0",
+                "on-secondary-fixed-variant": "#574500",
+                "surface-container": "#ffe9e3",
+                "tertiary-container": "#b1ada9",
+                "on-primary-fixed": "#3e001e",
+                "on-tertiary": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "margin-desktop": "64px",
+                "margin-mobile": "20px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "unit": "8px"
+        },
+        "fontFamily": {
+                "label-sm": [
+                        "Manrope"
+                ],
+                "body-lg": [
+                        "Manrope"
+                ],
+                "headline-lg": [
+                        "Bodoni Moda"
+                ],
+                "headline-lg-mobile": [
+                        "Bodoni Moda"
+                ],
+                "body-md": [
+                        "Manrope"
+                ],
+                "headline-md": [
+                        "Bodoni Moda"
+                ],
+                "display-lg": [
+                        "Bodoni Moda"
+                ],
+                "label-md": [
+                        "Manrope"
+                ]
+        },
+        "fontSize": {
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "48px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "display-lg": [
+                        "64px",
+                        {
+                                "lineHeight": "72px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background selection:bg-primary selection:text-on-primary">
+<div class="w-full min-h-screen h-auto transition-transform duration-500 ease-in-out transform translate-x-0" id="page-transition-wrapper">
+<header class="fixed top-0 w-full z-50 bg-background/60 backdrop-blur-md transition-all duration-500 hover:bg-background/90 group border-b border-primary/5"><div class="h-20 w-full px-margin-mobile md:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-4"><div class="w-10 h-10 bg-primary/10 flex items-center justify-center rounded-sm border border-primary/20"><span class="material-symbols-outlined text-primary text-[24px]">ه</span></div><span class="font-headline-md text-headline-md text-primary tracking-tighter uppercase">SERAPHIC LETTERS</span></div><nav class="items-center flex gap-4 md:gap-12" data-active-classes="text-primary border-b-2 border-primary"><a aria-current="page" class="font-label-md transition-all py-2 text-primary border-b-2 border-primary transition-link" data-path="gallery" href="index.html">Gallery</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all py-2 transition-link" data-path="process" href="contact.html">Contact</a></nav></div></header>
+<main class="w-full pt-20 bg-background relative min-h-screen h-auto"><div class="fixed inset-0 pointer-events-none opacity-[0.02] select-none flex items-center justify-center"><span class="font-display-lg text-[40rem] text-primary leading-none">Alif</span></div><div class="relative z-10"><div class="flex flex-col w-full min-h-full relative group transition-all duration-700 ease-in-out font-body-md h-auto" id="page-container">
+<!-- Hero Section with Blossom Background -->
+<section class="relative w-full min-h-[90vh] flex flex-col items-center justify-center pt-32 pb-16 px-margin-mobile md:px-margin-desktop">
+<!-- Absolute Background -->
+<div class="absolute inset-0 w-full h-full -z-10 bg-cover bg-center bg-no-repeat opacity-40 mix-blend-multiply fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYcroFVL9gsdQco-CPybLIkWuwCFQce28Hv0v56XYwF63bu01BvDXw3nfVrkN2vL7XlvKJbWsfbprhvZs4A7qqGfN3eV7bNiI8oJk9Ffkl9vcvZie3Hmld117GDWxzbPP23e5QiZb9zePNEbJ32EsnLmZyKIn1C_QlR-1X9leYgR8q2VuVGio2NFBUCh9BM8tZ3x7LEVygaTbaPYeYuIBo5Y5oSNeiX7ICIemGjEZvlXScfyPEQ6JA4YPT3qrg8BM5VA');"></div>
+<!-- Gradient Overlay for readability -->
+<div class="absolute inset-0 w-full h-full -z-10 bg-gradient-to-t from-background via-background/80 to-background/40"></div>
+<div class="relative z-10 w-full max-w-container-max mx-auto flex flex-col items-center justify-center text-center">
+<!-- Background Sketch Image -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl -z-10 opacity-70 mix-blend-multiply pointer-events-none">
+<img alt="Artist Sketch" class="w-full h-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtzRP32xGgK5rCORKQSk9r1wgjLKs57oBh7CqndTdb2W-lHZkqughGxptm62A5Atqaa8AMydOPMgZNCR6RGAEKURTsT1g3KPUTt3Uo0FnNUUGHUBoxC0lEF3hY4SkB-U4kGGvcdw5vJeSFyZpj0p6imue86oEuZs30JXethVQwzWQlNHFrqOMenlHgJQf4juiIqRsKYYXh35Qv7OET9RDCxaxVe8peTAyJlbC6wwdVzu54o9QUu19n_NAo"/>
+</div>
+<!-- Centered Text Content -->
+<div class="w-full flex flex-col items-center gap-6 mt-12 relative z-20">
+<h1 class="font-display-lg text-[10vw] md:text-[140px] text-primary tracking-[-0.05em] leading-[0.85] uppercase drop-shadow-lg"><div><br/></div><div><br/></div>HUDA BINTH SAJEED</h1>
+<p class="font-headline-md text-[32px] md:text-[48px] text-primary mt-2">الحافظة هدى بنت سجيد</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-4 leading-relaxed font-light">Buy.Order.Suggest</p>
+</div>
+</div>
+<!-- Scroll indicator -->
+</section>
+<!-- Ornamental Separator -->
+<div class="relative z-20 w-full flex justify-center items-center py-16 bg-background" id="gallery">
+<h2 class="font-label-md text-on-surface text-center uppercase tracking-[0.2em] relative">
+    Gallery
+    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-12 h-[1px] bg-primary/30"></div>
+</h2>
+</div>
+<!-- Highlights Gallery Section -->
+<section class="w-full pb-32 px-margin-mobile md:px-margin-desktop bg-background relative z-10">
+<!-- Gallery Grid -->
+<div class="w-full max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 relative z-10">
+<!-- Item 1: Thuluth Symphony -->
+<div class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-container-low rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-500 overflow-hidden flex items-center justify-center p-8 border border-primary/5">
+<img alt="Thuluth Symphony" class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA51ei5qDHzCS0a9l9KRDKUfmZw0NNegbTkqClh7mo55nVM9yQzLAXJYEKFw2VtYDDThxrXMJC82Z8T8-I5-tdExGWNnuCxEq94szPEkxWchl3QJ095ClpG44gI8N_mYxJnXGZRclLk4SgflnZpWltxBD2h048bg7wyNI6OT0W1uVX8WsecAh1GSFLtZwFbjBxGcJDpSIr-2QpIwKlL3mERMsnLdkgik_qD8Mi3QIE-jdpheW8T6HQAyZT6RHz4Oahmfg"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+</div>
+<div class="mt-8 flex flex-col gap-2">
+<div class="flex justify-between items-end border-b border-primary/10 pb-4">
+<div>
+<h3 class="font-headline-md text-[24px] text-on-surface group-hover:text-primary transition-colors">A Gift to one who tought us to believe in ous</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm"><br/></p>
+</div>
+<span class="font-display-lg text-[48px] text-primary/20 leading-[0.7] group-hover:text-primary transition-colors duration-500">01</span>
+</div>
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest text-[10px] mt-2">19 Feb, 2024</span>
+</div>
+</div>
+<!-- Item 2: Family is a gift -->
+<div class="flex flex-col group cursor-pointer md:mt-24">
+<div class="relative w-full aspect-[4/5] bg-surface-container-low rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-500 overflow-hidden flex items-center justify-center p-8 border border-primary/5">
+<img alt="Family is a gift from Allah" class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6Rk2nWRfQ5Yq0FPWeTAdc6Qq3y6vWDrHGlrP1dFp65TSsZ2Rwz_uDp_9sInbjumYi4lO10C-jYOI41GXBwNQxtyK9zjsDjsT4CiQHiK3tHGUkzcXlO3sMgUnH4Ev1xfy4cwF5S7Q6oUXN5mKwvV4t5-jugMJqkKYc3Y1mUKBBsjcbRxa_OgqIYpJUexVbww3D5UTgPa8tnhbGKj8rG7z9YuQOXHo6HAbgNcv7VQp4a5giQEeN029dWFacVLCZXsO-AA"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+</div>
+<div class="mt-8 flex flex-col gap-2">
+<div class="flex justify-between items-end border-b border-primary/10 pb-4">
+<div>
+<h3 class="font-headline-md text-[24px] text-on-surface group-hover:text-primary transition-colors">Family is a Gift from Allah</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm"><br/></p>
+</div>
+<span class="font-display-lg text-[48px] text-primary/20 leading-[0.7] group-hover:text-primary transition-colors duration-500">02</span>
+</div>
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest text-[10px] mt-2">14 Apr, 2024</span>
+</div>
+</div>
+<!-- Item 3: Celestial Alignment -->
+<div class="flex flex-col group cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-surface-container-low rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-500 overflow-hidden flex items-center justify-center p-8 border border-primary/5">
+<img alt="Celestial Alignment" class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAERfgZdj8388frVdbhxyJfU7YPdZF84nrQng-ugew2KLF9PGy7ErlZdHXxwQlfwjkiNs2ZwXz55nUzXCE2sjd2xZMW7nWiVRd5tiSLdXZi54eeJecZRYR_yGCbKWI60xD3V8GTT5I9CiKNbrnh8jGoEUvMwca9-SD-HZ1tZ1EQCae7xU71fG8em4E5krJPaf5RykZ9cwT4kmh69DBB6Mp1hmyqISI1Ij6AxhWz8veubaQOroc63Vja_XZrrIYn3ZFk1Q"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+</div>
+<div class="mt-8 flex flex-col gap-2">
+<div class="flex justify-between items-end border-b border-primary/10 pb-4">
+<div>
+<h3 class="font-headline-md text-[24px] text-on-surface group-hover:text-primary transition-colors">All praise be to Allah</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm"><br/></p>
+</div>
+<span class="font-display-lg text-[48px] text-primary/20 leading-[0.7] group-hover:text-primary transition-colors duration-500">03</span>
+</div>
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest text-[10px] mt-2">19 Mar, 2024</span>
+</div>
+</div>
+<!-- Item 4: Thuluth Harmony -->
+<div class="flex flex-col group cursor-pointer md:mt-24">
+<div class="relative w-full aspect-[4/5] bg-surface-container-low rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-500 overflow-hidden flex items-center justify-center p-8 border border-primary/5">
+<img alt="Thuluth Harmony" class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEc0R9Z6XDkInvC2k8HgzLhQW9Jy-9BmdJ_3ToW72hgGWuO_J1Y1OpAWSqsNT3M9CEpj_9DiLwWYpgx7GfKvNywwIeKfRHi3qQw7TjY25Z2JkpDG6UAtsEHxaZL7tlF3IQPBIkAYq8m4bKiQ7k7zMxhNDuitzKT8BAZmkQHgHU20ZZYgnq7Moaw9rBsnJ2Uz0T6VCio4zbPDM8bPj_V6D_CjiLst5sedN5GgF6zi57SQRdMGiZCLwzZ4R-8PL0UAqnPna8kFr_Dp3k1w"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+</div>
+<div class="mt-8 flex flex-col gap-2">
+<div class="flex justify-between items-end border-b border-primary/10 pb-4">
+<div>
+<h3 class="font-headline-md text-[24px] text-on-surface group-hover:text-primary transition-colors">Allah is enough</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm"><br/></p>
+</div>
+<span class="font-display-lg text-[48px] text-primary/20 leading-[0.7] group-hover:text-primary transition-colors duration-500">04</span>
+</div>
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest text-[10px] mt-2">08 Apr, 2024</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Quote Section -->
+<section class="w-full py-24 bg-surface-container flex items-center justify-center px-margin-mobile md:px-margin-desktop relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-cover bg-center mix-blend-multiply" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDiRzUInK_RnzjcGvE6qJdZ2qg3Soec63afSfBkCDVu9wySPrBdKDSzc55KcP-zW6RJE6cwOxaU_Vps6IcFItMhv6T26gGwlLfGdRcPOnCleXeFLRdG7Lyrm8Uf5PFeP68XaW1-otdzAloFWMarAF_ct1z4UyTI41t-qJ8V1HJvBPXSnwACbJMi9D0n6fwevw11WYiPwlT9aiMf8Q6Qst7pdXNTw365psA-3eAkxts1Fu7PI8V_j5hIiAQ4i4h5x3I_Bw');"></div>
+<div class="max-w-3xl text-center relative z-10">
+<span class="material-symbols-outlined text-primary/40 text-[64px] mb-6 block">format_quote</span>
+<p class="font-display-lg text-[32px] md:text-[48px] leading-tight text-on-surface mb-8">
+                 "In the curve of every letter lies the breath of a blossoming soul."
+             </p>
+<p class="font-label-md uppercase tracking-[0.3em] text-primary">Huda Binth Sajeed</p>
+</div>
+</section>
+</div></div></main>
+<footer class="w-full bg-surface-container-lowest py-12 border-t border-primary/10 relative z-20"><div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8"><div class="flex flex-col items-center md:items-start"><span class="font-headline-md text-headline-md text-primary mb-2">Seraphic Letters</span><p class="font-body-md text-sm text-on-surface-variant font-light">Letters with meaning and beauty</p></div><div class="flex gap-8"><span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors text-xl">brush</span><span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors text-xl">palette</span><span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors text-xl">history_edu</span></div><div class="font-label-sm uppercase tracking-widest text-[10px] text-on-tertiary-container">© 2024 CALLIGRAPHY ARTIST. ALL RIGHTS RESERVED.</div></div></footer>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const links = document.querySelectorAll('.transition-link');
+    const wrapper = document.getElementById('page-transition-wrapper');
+    
+    links.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = link.getAttribute('href');
+        if(target && target !== '#') {
+            wrapper.classList.remove('translate-x-0');
+            wrapper.classList.add('-translate-x-full');
+            
+            setTimeout(() => {
+                window.location.href = target;
+            }, 500);
+        }
+      });
+    });
+  });
+</script>
+</body></html>
